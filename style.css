@@ -1,0 +1,133 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background-color: #f8d2eb;
+}
+
+/*** NAVBAR ***/
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #030116;
+    padding: 10px 20px;
+}
+
+.navbar:hover{
+    border:4px solid #700560
+}
+
+.logo img{
+    width: 40px;
+    border-radius: 50%;
+    color: white;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+.menu a:hover{
+        border:2px solid #ffd9f9
+}
+
+
+.search input{
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+.search button{
+    padding: 5px 10px;
+    border: none;
+    background-color:#f1a9d9;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/*** start ***/
+
+.start{
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.text h1{
+    font-size: 30px;
+    background-color:#eecae2 ;
+}
+
+.text button{
+    padding: 10px 15px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* IMAGE */
+
+.image img{
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* ABOUT */
+.about{
+    background-color: #f8d2eb;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* SKILLS */
+
+.skills{
+    text-align: center;
+    padding: 20px;
+}
+
+.skill-boxes{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.box{
+    background-color: #0a0000;
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.box:hover{
+    border: 2px solid #700560 ;
+}
+
+/* CONTACT */
+
+.contact{
+    background-color: #f8d2eb;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+
+.footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
